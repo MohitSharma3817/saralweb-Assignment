@@ -1,0 +1,11 @@
+{
+  "name": "saral-merge-timeranges",
+  "version": "1.0.0",
+  "description": "NodeJS module to merge discontinuous time ranges within a given threshold.",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Mohit Sharma",
+  "license": "ISC"
+}
